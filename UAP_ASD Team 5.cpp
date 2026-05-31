@@ -2,6 +2,13 @@
 
 using namespace std;
 
+// ====Kelompok 5====
+// Mahzar Alam - 255150300111012
+// Zidane Zulfanali Hafid - 255150300111012
+// Muthiara Maharani Safvitri - 255150307111025
+// Muahmmad Faiz Zaidan - 255150307111029
+
+
 //====HELPER FUNCTION String====
 bool isStringEqual(const char* str1, const char* str2) {
     int i = 0;
