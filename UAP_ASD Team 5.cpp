@@ -74,13 +74,12 @@ int hitungScore(Sensor s) {
     return (ideal * 100) / 5;
 }
 
-// Catatan: Fungsi wilayah ini disesuaikan dengan contoh di PDF.
-// Nanti silakan sesuaikan dengan 3 digit NIM kelompokmu.
 int getWilayah(const char* id) {
     if (id[0] == '0' && id[1] == '1' && id[2] == '2') return 1;
     if (id[0] == '0' && id[1] == '1' && id[2] == '4') return 2;
     if (id[0] == '0' && id[1] == '2' && id[2] == '9') return 3;
-    return 4;
+    if (id[0] == '0' && id[1] == '2' && id[2] == '5') return 4;
+    return 5;
 }
 
 // ====Function 1: Menambahkan User====
